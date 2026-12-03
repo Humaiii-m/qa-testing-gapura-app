@@ -1,1 +1,4 @@
+
 Bug ID,Title,Related Test Case,Severity,Priority,Status,Date,Evidence
+BUG-001,"Google Maps field accepts and saves non-URL input",TC-OWN-007,Pending Confirmation,Pending Confirmation,Open - Pending Confirmation,2026-12-04,"TC-OWN-007_manual_05.png; TC-OWN-007_manual_07.png"
+BUG-002,"Shopee link field does not retain the entered URL after saving",TC-OWN-007,Medium,Medium,Open,2026-12-04,"Evidence filenames to be confirmed"
