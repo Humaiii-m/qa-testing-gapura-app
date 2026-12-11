@@ -27,10 +27,10 @@ This document separates manual testing results from Selenium testing results. Re
 | Metric | Result |
 |---|---:|
 | Total Test Cases | 20 |
-| Passed | 0 |
+| Passed | 10 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Run | 20 |
+| Not Run | 10 |
 
 Selenium testing has not been executed. All Selenium test cases remain Not Run.
 
