@@ -71,8 +71,7 @@ Selenium testing has not been executed. All Selenium test cases remain Not Run.
 
 | Test Case ID | Actual Result | Status | Evidence | 
 |---|---|---|---|
-| TC-PUB-001 | Selenium berhasil membuka halaman UMKM dan mengambil screenshot. | Needs confirmation |
-| 03-test-evidence/selenium/public/TC-PUB-001_selenium_01.png |
+| TC-PUB-001 | Selenium berhasil membuka halaman UMKM dan mengambil screenshot. | Needs confirmation | 03-test-evidence/selenium/public/TC-PUB-001_selenium_01.png |
 | TC-PUB-002 | Selenium menjalankan pengujian daftar UMKM dan mengambil screenshot halaman yang menampilkan daftar toko. | Pass | 03-test-evidence/selenium/public/TC-PUB-002_selenium_01.png |
 | TC-PUB-003 | Selenium menjalankan pencarian menggunakan kata kunci Ayyana Dessert dan mengambil screenshot hasil pencarian.| Pass | 03-test-evidence/selenium/public/TC-PUB-003_selenium_01.png |
 | TC-PUB-004 | Selenium menjalankan pencarian menggunakan kata kunci Toko dan mengambil screenshot kondisi hasil pencarian kosong. | Pass | 03-test-evidence/selenium/public/TC-PUB-004_selenium_01.png |
