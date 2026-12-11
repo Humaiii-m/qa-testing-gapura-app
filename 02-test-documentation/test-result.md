@@ -69,9 +69,20 @@ Selenium testing has not been executed. All Selenium test cases remain Not Run.
 
 ### 3.3 Selenium Testing
 
-Selenium testing has not been executed. All 20 Selenium execution records remain Not Run.
-
-The Selenium test execution will be documented separately after the automation scripts have been prepared and executed.
+| Test Case ID | Actual Result | Status | Evidence | 
+|---|---|---|---|
+| TC-PUB-001 | Selenium berhasil membuka halaman UMKM dan mengambil screenshot. | Needs confirmation |
+| 03-test-evidence/selenium/public/TC-PUB-001_selenium_01.png |
+| TC-PUB-002 | Selenium menjalankan pengujian daftar UMKM dan mengambil screenshot halaman yang menampilkan daftar toko. | Pass | 03-test-evidence/selenium/public/TC-PUB-002_selenium_01.png |
+| TC-PUB-003 | Selenium menjalankan pencarian menggunakan kata kunci Ayyana Dessert dan mengambil screenshot hasil pencarian.
+| Pass | 03-test-evidence/selenium/public/TC-PUB-003_selenium_01.png |
+| TC-PUB-004 | Selenium menjalankan pencarian menggunakan kata kunci Toko dan mengambil screenshot kondisi hasil pencarian kosong. | Pass | 03-test-evidence/selenium/public/TC-PUB-004_selenium_01.png |
+| TC-PUB-005 | Selenium menjalankan skenario pencarian dengan kolom kosong dan mengambil screenshot hasil yang ditampilkan. | Needs Confirmation | 03-test-evidence/selenium/public/TC-PUB-005_selenium_01.png |
+| TC-PUB-006 | Selenium menjalankan skenario pemilihan kategori Kuliner dan mengambil screenshot halaman hasil filter. | Needs Confirmation | 03-test-evidence/selenium/public/TC-PUB-006_selenium_01.png |
+| TC-PUB-007 | Selenium menjalankan skenario membuka detail toko Ayyana Dessert dan mengambil screenshot halaman detail toko. | Pass | 03-test-evidence/selenium/public/TC-PUB-007_selenium_01.png |
+| TC-PUB-008 | Sistem berhasil menampilkan daftar produk dalam bentuk kartu yang memuat foto, nama produk, harga, dan tombol Mau Ini. | Needs Confirmation | `03-test-evidence/manual/public/TC-PUB-008_manual_01.png` |
+| TC-PUB-009 | Selenium menjalankan skenario membuka detail produk Sumpia Abon Sapi Ayyana dan mengambil screenshot halaman detail produk. | Pass | 03-test-evidence/selenium/public/TC-PUB-009_selenium_01.png |
+| TC-PUB-010 | Selenium menjalankan skenario tombol Pesan Sekarang dan mengambil screenshot hasil pengalihan menuju WhatsApp. | Pass | 03-test-evidence/selenium/public/TC-PUB-010_selenium_01.png |
 
 ## 4. Notes
 
