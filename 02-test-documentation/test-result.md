@@ -74,8 +74,7 @@ Selenium testing has not been executed. All Selenium test cases remain Not Run.
 | TC-PUB-001 | Selenium berhasil membuka halaman UMKM dan mengambil screenshot. | Needs confirmation |
 | 03-test-evidence/selenium/public/TC-PUB-001_selenium_01.png |
 | TC-PUB-002 | Selenium menjalankan pengujian daftar UMKM dan mengambil screenshot halaman yang menampilkan daftar toko. | Pass | 03-test-evidence/selenium/public/TC-PUB-002_selenium_01.png |
-| TC-PUB-003 | Selenium menjalankan pencarian menggunakan kata kunci Ayyana Dessert dan mengambil screenshot hasil pencarian.
-| Pass | 03-test-evidence/selenium/public/TC-PUB-003_selenium_01.png |
+| TC-PUB-003 | Selenium menjalankan pencarian menggunakan kata kunci Ayyana Dessert dan mengambil screenshot hasil pencarian.| Pass | 03-test-evidence/selenium/public/TC-PUB-003_selenium_01.png |
 | TC-PUB-004 | Selenium menjalankan pencarian menggunakan kata kunci Toko dan mengambil screenshot kondisi hasil pencarian kosong. | Pass | 03-test-evidence/selenium/public/TC-PUB-004_selenium_01.png |
 | TC-PUB-005 | Selenium menjalankan skenario pencarian dengan kolom kosong dan mengambil screenshot hasil yang ditampilkan. | Needs Confirmation | 03-test-evidence/selenium/public/TC-PUB-005_selenium_01.png |
 | TC-PUB-006 | Selenium menjalankan skenario pemilihan kategori Kuliner dan mengambil screenshot halaman hasil filter. | Needs Confirmation | 03-test-evidence/selenium/public/TC-PUB-006_selenium_01.png |
