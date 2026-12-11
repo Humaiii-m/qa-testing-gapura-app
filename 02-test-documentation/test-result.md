@@ -16,11 +16,11 @@ This document separates manual testing results from Selenium testing results. Re
 | Metric | Result |
 |---|---:|
 | Total Test Cases | 20 |
-| Passed | 12 |
+| Passed | 14 |
 | Failed | 0 |
 | Blocked | 0 |
-| Needs Confirmation | 4 |
-| Not Run | 4 |
+| Needs Confirmation | 5 |
+| Not Run | 1 |
 
 ### 2.2 Selenium Testing Summary
 
